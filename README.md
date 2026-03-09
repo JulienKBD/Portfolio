@@ -68,38 +68,6 @@ Personal portfolio website built with **Next.js 14**, **React Three Fiber**, and
 | **UI**         | shadcn/ui, Radix UI, Lucide Icons                      |
 | **Linting**    | ESLint, eslint-config-next                             |
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-- **Node.js** ≥ 18
-- **npm**, **yarn**, or **pnpm**
-
-### Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/<your-username>/portfolio-2026.git
-cd portfolio-2026
-
-# Install dependencies
-npm install
-
-# Start the development server
-npm run dev
-```
-
-The app will be running at [http://localhost:3000](http://localhost:3000).
-
-### Available Scripts
-
-| Command         | Description                        |
-| --------------- | ---------------------------------- |
-| `npm run dev`   | Start development server           |
-| `npm run build` | Create optimized production build  |
-| `npm run start` | Serve production build             |
-| `npm run lint`  | Run ESLint                         |
-
 ## 🌐 Internationalization
 
 The portfolio supports **English** and **French** via a custom context-based i18n system in `lib/lang.tsx`. Language can be toggled from the navbar. All UI strings are centralized in translation records for easy maintenance.
